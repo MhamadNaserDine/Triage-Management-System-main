@@ -1,4 +1,5 @@
 git --version
+echo "# Triage Management System" > README.md
 # this file is designed for handling the dataset, loading, saving, cleaning, and preparing patient data.
 
 
